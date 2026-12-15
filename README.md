@@ -6,7 +6,11 @@ Multi-purpose voltage and frequency probe designed for Caltech EE 13.
 
 ![Assembled multi-purpose probe](img/assembled-probe.jpg)
 
-![PCB layout](img/pcb-layout.png)
+## PCB views
+
+![PCB front](img/pcb-front.png)
+
+![PCB back](img/pcb-back.png)
 
 ## Description
 
@@ -24,7 +28,7 @@ The circuit uses an AT90S4414 microcontroller with PAL16V8 programmable logic, a
 - [`gerber/`](gerber/) — two-layer Gerber and NC drill fabrication outputs
 - [`docs/schematic.pdf`](docs/schematic.pdf) — complete circuit schematic
 - [`docs/pcb-layout.pdf`](docs/pcb-layout.pdf) — PCB layout print
-- [`img/`](img/) — assembled-board photo and PCB preview
+- [`img/`](img/) — assembled-board photo and matched front/back PCB views
 - [`docs/EXPORTING-PCB-IMAGES.md`](docs/EXPORTING-PCB-IMAGES.md) — how to export polished front/back images from Altium
 
 ## Author

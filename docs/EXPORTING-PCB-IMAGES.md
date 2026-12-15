@@ -20,7 +20,7 @@ For a layer-based image rather than a realistic 3D render, create separate PCB p
 
 ## Add the images to the README
 
-After exporting, replace the current PCB-layout image in `README.md` with:
+The cropped exports are included in `README.md` with:
 
 ```markdown
 ![PCB front](img/pcb-front.png)
