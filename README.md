@@ -29,7 +29,6 @@ The circuit uses an AT90S4414 microcontroller with PAL16V8 programmable logic, a
 - [`docs/schematic.pdf`](docs/schematic.pdf) — complete circuit schematic
 - [`docs/pcb-layout.pdf`](docs/pcb-layout.pdf) — PCB layout print
 - [`img/`](img/) — assembled-board photo and matched front/back PCB views
-- [`docs/EXPORTING-PCB-IMAGES.md`](docs/EXPORTING-PCB-IMAGES.md) — how to export polished front/back images from Altium
 
 ## Author
 
