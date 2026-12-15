@@ -1,1 +1,11 @@
 tmp/
+
+# Altium-generated history, previews, logs, and local output folders
+History/
+Project Logs for */
+Project Outputs for */
+__Previews/
+*.PrjPcbStructure
+*.PcbDocPreview
+*.SchDocPreview
+*.log
