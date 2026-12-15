@@ -6,11 +6,23 @@ Multi-purpose voltage and frequency probe designed for Caltech EE 13.
 
 ![Assembled multi-purpose probe](img/assembled-probe.jpg)
 
+## Final demo
+
+Final demonstration of the assembled board using the EE 13 test equipment. I tested multiple input frequencies and voltage levels, adjusted the low and high voltage thresholds, switched among measurement modes, and verified the displayed event-count calculations and indicator feedback.
+
+![Final demonstration measuring a test circuit](img/final-demo.jpg)
+
 ## PCB views
 
 ![PCB top-layer routing](img/pcb-front.png)
 
 ![PCB bottom-layer routing](img/pcb-back.png)
+
+## Schematic
+
+[Open the complete schematic as a PDF](docs/schematic.pdf)
+
+![EE 13 multi-purpose probe schematic](img/schematic.png)
 
 ## Description
 
@@ -28,7 +40,7 @@ The circuit uses an AT90S4414 microcontroller with PAL16V8 programmable logic, a
 - [`gerber/`](gerber/) — two-layer Gerber and NC drill fabrication outputs
 - [`docs/schematic.pdf`](docs/schematic.pdf) — complete circuit schematic
 - [`docs/pcb-layout.pdf`](docs/pcb-layout.pdf) — two-page top/bottom PCB routing print
-- [`img/`](img/) — assembled-board photo and matched top/bottom PCB routing views
+- [`img/`](img/) — assembled-board and final-demo photos, schematic preview, and matched top/bottom PCB routing views
 
 ## Author
 
